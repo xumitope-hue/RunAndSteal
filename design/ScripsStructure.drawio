@@ -1,0 +1,47 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="77Tsv0BTj5kPXlGbtrZ_">
+    <mxGraphModel dx="617" dy="512" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HWTb4uRo4P1hQOE6yD0X-1" parent="1" style="html=1;whiteSpace=wrap;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="GameManager" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="HWTb4uRo4P1hQOE6yD0X-2" parent="1" style="whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="ChooseLevelScene" vertex="1">
+          <mxGeometry height="80" width="120" x="120" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="HWTb4uRo4P1hQOE6yD0X-10" edge="1" parent="1" source="HWTb4uRo4P1hQOE6yD0X-1" style="endArrow=classic;html=1;rounded=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="HWTb4uRo4P1hQOE6yD0X-2" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1" as="geometry">
+            <mxPoint x="410" y="520" as="sourcePoint" />
+            <mxPoint x="460" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HWTb4uRo4P1hQOE6yD0X-11" edge="1" parent="1" source="HWTb4uRo4P1hQOE6yD0X-1" style="endArrow=classic;html=1;rounded=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="HWTb4uRo4P1hQOE6yD0X-12" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.45" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="460" />
+            </Array>
+            <mxPoint x="510" y="430" as="sourcePoint" />
+            <mxPoint x="460" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HWTb4uRo4P1hQOE6yD0X-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="LevelScene&lt;div&gt;(many)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="HWTb4uRo4P1hQOE6yD0X-13" edge="1" parent="1" source="HWTb4uRo4P1hQOE6yD0X-1" style="endArrow=classic;html=1;rounded=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="HWTb4uRo4P1hQOE6yD0X-14" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.15" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="440" />
+              <mxPoint x="740" y="440" />
+            </Array>
+            <mxPoint x="630" y="490" as="sourcePoint" />
+            <mxPoint x="720" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HWTb4uRo4P1hQOE6yD0X-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Settlement" vertex="1">
+          <mxGeometry height="80" width="120" x="680" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

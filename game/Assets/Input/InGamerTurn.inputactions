@@ -1,0 +1,62 @@
+{
+    "name": "InGamerTurn",
+    "maps": [
+        {
+            "name": "PlayerTurn",
+            "id": "9932d75a-20a9-4636-9639-8c183eee0bcb",
+            "actions": [
+                {
+                    "name": "Click",
+                    "type": "Button",
+                    "id": "d616f062-dc52-4781-92bb-94d3f71fb8c2",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "edbd5d50-c757-44ef-88f5-c21544c5d584",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "ActivateScene",
+            "id": "62bf1312-0982-4bc7-abcb-32878cc8b3b6",
+            "actions": [
+                {
+                    "name": "Start",
+                    "type": "Button",
+                    "id": "a779cef9-93a5-43b0-93c5-5d6226ed5776",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "cc288c91-99c7-484c-ad43-6c597ceb22d4",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Start",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

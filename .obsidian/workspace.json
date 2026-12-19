@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "4a5d8d3d1e915ee4",
+    "type": "split",
+    "children": [
+      {
+        "id": "23477b64c40c0251",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb9c8841cf018621",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "research/Game Design Workspace/Chapter 3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Chapter 3"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8e49e6c7c23967a6",
+    "type": "split",
+    "children": [
+      {
+        "id": "266596f28838c983",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "854d2e77d1cc10e4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "144d6363f83c10e7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "a6ec1304feb345c6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "f74d2ef494f82738",
+    "type": "split",
+    "children": [
+      {
+        "id": "efa374bfec9539a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da291b424f4e1a39",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "research/Study Resources/Game Design Workspace.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "a1d76e5191b66e8b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "learning/NightScenes-从零制作等轴测瓦片.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "9a213f8904b9dcb2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "7b7afb2c80ff872e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "2d3340c777517d01",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "research/Game Design Workspace/Chapter 3.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "eb9c8841cf018621",
+  "lastOpenFiles": [
+    "research/Game Design Workspace/00 - GDW 内容索引.md",
+    "research/Game Design Workspace/Chapter 2.md",
+    "research/Game Design Workspace/GDW Note.md",
+    "research/Game Design Workspace/Game Design Workspace.md",
+    "design/261219-游戏流程设计.drawio",
+    "research/Game Design Workspace/Chapter 16.md",
+    "research/Game Design Workspace/Chapter 13.md",
+    "research/Game Design Workspace/Chapter 10.md",
+    "research/Game Design Workspace/Chapter 11.md",
+    "research/Game Design Workspace/Chapter 9.md",
+    "research/Game Design Workspace/Chapter 12.md",
+    "research/Game Design Workspace/Chapter 6.md",
+    "research/Game Design Workspace/Chapter 8.md",
+    "research/Game Design Workspace/Chapter 7.md",
+    "research/Game Design Workspace/Chapter 3.md",
+    "research/Game Design Workspace/Chapter 15.md",
+    "research/Game Design Workspace/Chapter 14.md",
+    "research/Game Design Workspace/11-13.md",
+    "research/Game Design Workspace/9-10.md",
+    "research/Game Design Workspace/Chapter 5.md",
+    "research/Game Design Workspace/6-8.md",
+    "research/Game Design Workspace/Chapter 4.md",
+    "design/玩法设计/经营系统设计.md",
+    "design/玩法设计/夜间.md",
+    "design/玩法设计",
+    "design/游戏流程设计.md",
+    "新增物品清单.md",
+    "lab/NightScenes/NightScenes_Unity/Temp/UnityTempFile-07b3e13945054ab428963fbf405bb6bb",
+    "lab/NightScenes/NightScenes_Unity/Temp/UnityTempFile-f6a57f664b294e64d88a6b55446aead4",
+    "lab/NightScenes/NightScenes_Unity/Temp/ADB-Refreshad802fb9f0100f84bb37dbba87d8aaef",
+    "lab/NightScenes/NightScenes_Unity/Library/Artifacts/6b/6b213b92ec3dd05703a57b028d7b8eab",
+    "lab/NightScenes/NightScenes_Unity/Temp/Burst/burst-aotrw0p2hq7.6q3",
+    "lab/NightScenes/NightScenes_Unity/Temp/Burst/burst-aoteb01mt92.xdu",
+    "lab/NightScenes/NightScenes_Unity/Temp/Burst/burst-aotje7oil0k.6qi",
+    "lab/NightScenes/NightScenes_Unity/Temp/Burst/burst-aot1n5kyeog.ifg",
+    "design/261211-NightSceneFlow.png",
+    "design/Draw To PNG/261211-NightSceneFlow.png",
+    "file:D:/projects/个人发展规划/春招S1_261216/汇总/20261216_215232/汇总报告.md",
+    "research/SE-EDU/课件/assets/architecture/Accelerator_Architecture.png",
+    "research/SE-EDU/课件/assets/principles/commandQueue.png",
+    "research/SE-EDU/课件/assets/principles/rectangleSquare.png",
+    "research/SE-EDU/课件/assets/principles/payroll_babf93.png",
+    "research/SE-EDU/课件/assets/principles/43e934733b9a8486c3c0757609c8894d.png",
+    "research/SE-EDU/课件/assets/principles/payroll.png",
+    "research/SE-EDU/课件/assets/principles/payrollEmployee.png",
+    "research/SE-EDU/课件/assets/principles/playerPuzzleManager.png"
+  ]
+}

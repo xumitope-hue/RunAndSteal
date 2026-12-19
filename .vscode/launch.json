@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "F003 · C# 控制台练习",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "构建 F003 练习工程",
+            "program": "${workspaceFolder}/lab/CrimeExpansion.Lab/bin/Debug/net10.0/CrimeExpansion.Lab.dll",
+            "cwd": "${workspaceFolder}/lab/CrimeExpansion.Lab",
+            "console": "integratedTerminal"
+        }
+    ]
+}
