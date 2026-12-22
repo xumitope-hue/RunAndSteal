@@ -1,0 +1,18 @@
+# Large visual reference archive (kept locally, excluded from Git)
+design/素材/
+
+# Draw.io auto-backup & lock files
+*.drawio.bkp
+**/.$*.drawio.bkp
+
+# Obsidian local UI / reading state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/read-progress/data.json
+
+# OS & editor temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

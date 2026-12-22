@@ -1,0 +1,156 @@
+<mxfile host="Electron">
+  <diagram id="DaffY2zUnh-Qu5g_-kgP" name="初始化">
+    <mxGraphModel dx="1284" dy="827" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0f3ICJZK_g4ISmcobZ5t-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#F0F0F0, #1f1f1f);size=80;" value="" vertex="1">
+          <mxGeometry height="840" width="40" x="-340" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="0f3ICJZK_g4ISmcobZ5t-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#F0F0F0, #1f1f1f);size=80;" value="InputManager" vertex="1">
+          <mxGeometry height="840" width="160" x="-160" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="0f3ICJZK_g4ISmcobZ5t-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#F0F0F0, #1f1f1f);size=80;" value="NightManager" vertex="1">
+          <mxGeometry height="840" width="160" x="120" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-15" parent="0f3ICJZK_g4ISmcobZ5t-4" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#FF0000,#FF3333);fillColor=light-dark(#D9EAF7, #1a2934);labelPosition=left;verticalLabelPosition=top;align=right;verticalAlign=bottom;" value="Handle...()&lt;font color=&quot;rgba(0, 0, 0, 0)&quot;&gt;&lt;span style=&quot;color: light-dark(transparent, rgb(255, 255, 255));&quot;&gt;/&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(255, 0, 0), rgb(255, 255, 255));&quot;&gt;Start()&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="290" width="20" x="70" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="0f3ICJZK_g4ISmcobZ5t-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#F0F0F0, #1f1f1f);size=80;" value="PrepManager" vertex="1">
+          <mxGeometry height="840" width="160" x="400" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="0f3ICJZK_g4ISmcobZ5t-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#F0F0F0, #1f1f1f);size=80;" value="MapManager" vertex="1">
+          <mxGeometry height="840" width="160" x="960" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-3" parent="0f3ICJZK_g4ISmcobZ5t-6" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#D9EAF7, #1a2934);labelPosition=left;verticalLabelPosition=top;align=right;verticalAlign=bottom;" value="Handle...()" vertex="1">
+          <mxGeometry height="240" width="20" x="70" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-6" edge="1" parent="0f3ICJZK_g4ISmcobZ5t-6" source="rU7sWAlZ73zLmYH_MViF-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=8;jumpSize=8;sourcePerimeterSpacing=0;fixedPointSpacing=1;targetPerimeterSpacing=0;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;" target="rU7sWAlZ73zLmYH_MViF-3" value="Instance target map prefab">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="400" />
+              <mxPoint x="120" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0f3ICJZK_g4ISmcobZ5t-7" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#F0F0F0, #1f1f1f);size=80;" value="TileInfoManager" vertex="1">
+          <mxGeometry height="840" width="160" x="1240" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-10" parent="0f3ICJZK_g4ISmcobZ5t-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#D9EAF7, #1a2934);labelPosition=left;verticalLabelPosition=top;align=right;verticalAlign=bottom;" value="Awake()" vertex="1">
+          <mxGeometry height="380" width="20" x="70" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-11" edge="1" parent="1" source="rU7sWAlZ73zLmYH_MViF-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=8;" target="rU7sWAlZ73zLmYH_MViF-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-12" connectable="0" parent="rU7sWAlZ73zLmYH_MViF-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Check if TileData configed" vertex="1">
+          <mxGeometry relative="1" x="0.1556" y="-2" as="geometry">
+            <mxPoint x="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-13" edge="1" parent="1" source="rU7sWAlZ73zLmYH_MViF-10" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=8;dashed=1;" target="rU7sWAlZ73zLmYH_MViF-3" value="return bool IsInitialized">
+          <mxGeometry relative="1" x="0.0385" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-14" edge="1" parent="1" source="rU7sWAlZ73zLmYH_MViF-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=8;dashed=1;" target="rU7sWAlZ73zLmYH_MViF-15" value="">
+          <mxGeometry relative="1" x="-0.5" as="geometry">
+            <Array as="points">
+              <mxPoint x="615" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-12" parent="0" value="连接器" />
+        <mxCell id="vrYoquOs3x_3YFy68ECE-13" edge="1" parent="vrYoquOs3x_3YFy68ECE-12" source="0f3ICJZK_g4ISmcobZ5t-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=8;" target="0f3ICJZK_g4ISmcobZ5t-5" value="">
+          <mxGeometry relative="1" x="-0.499" as="geometry">
+            <Array as="points">
+              <mxPoint x="119.5" y="-120" />
+            </Array>
+            <mxPoint x="-120" y="-120" as="sourcePoint" />
+            <mxPoint x="359" y="-120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-14" connectable="0" parent="vrYoquOs3x_3YFy68ECE-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6994" y="-2" as="geometry">
+            <mxPoint x="58" y="58" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-15" connectable="0" parent="vrYoquOs3x_3YFy68ECE-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="return form info / Destory Input System InPrep" vertex="1">
+          <mxGeometry relative="1" x="-0.3612" y="-1" as="geometry">
+            <mxPoint x="-29" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-16" edge="1" parent="vrYoquOs3x_3YFy68ECE-12" source="0f3ICJZK_g4ISmcobZ5t-2" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=8;" target="0f3ICJZK_g4ISmcobZ5t-3" value="">
+          <mxGeometry relative="1" x="0.005" as="geometry">
+            <Array as="points">
+              <mxPoint x="-220.5" y="-159.9999999999999" />
+            </Array>
+            <mxPoint x="-320" y="-160" as="sourcePoint" />
+            <mxPoint x="-121" y="-160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-17" connectable="0" parent="vrYoquOs3x_3YFy68ECE-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1658" y="-1" as="geometry">
+            <mxPoint x="204" y="49" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-18" connectable="0" parent="vrYoquOs3x_3YFy68ECE-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Click for submit form" vertex="1">
+          <mxGeometry relative="1" x="-0.1859" as="geometry">
+            <mxPoint x="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-19" edge="1" parent="vrYoquOs3x_3YFy68ECE-12" source="rU7sWAlZ73zLmYH_MViF-15" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=#FF3333;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=8;startArrow=classic;startFill=1;dashed=1;" target="0f3ICJZK_g4ISmcobZ5t-5" value="&lt;span style=&quot;font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(27, 29, 30); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Event: StartInitialScene&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.0409" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="339.4999999999998" y="-40" />
+            </Array>
+            <mxPoint x="80" y="-40" as="sourcePoint" />
+            <mxPoint x="319" y="-40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-20" connectable="0" parent="vrYoquOs3x_3YFy68ECE-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;fontColor=light-dark(#FF0000,#FFFFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Dictionary for&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;&quot;&gt;. Confirmed Destination&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;&quot;&gt;2. Formed Team&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(255, 0, 0), rgb(255, 51, 51));&quot;&gt;3. &lt;span style=&quot;background-color: transparent;&quot;&gt;Confirmed &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Loadout&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.6431" y="-1" as="geometry">
+            <mxPoint x="-91" y="39" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-21" edge="1" parent="vrYoquOs3x_3YFy68ECE-12" style="endArrow=none;dashed=1;html=1;rounded=1;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=8;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6681" as="geometry">
+            <mxPoint x="-400" y="-80" as="sourcePoint" />
+            <mxPoint x="1480" y="-80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vrYoquOs3x_3YFy68ECE-22" connectable="0" parent="vrYoquOs3x_3YFy68ECE-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="以上未实现" vertex="1">
+          <mxGeometry relative="1" x="-0.983" y="-2" as="geometry">
+            <mxPoint x="14" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-4" edge="1" parent="vrYoquOs3x_3YFy68ECE-12" source="rU7sWAlZ73zLmYH_MViF-15" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=8;" target="rU7sWAlZ73zLmYH_MViF-17" value="">
+          <mxGeometry relative="1" x="0.5154" as="geometry">
+            <Array as="points">
+              <mxPoint x="344.5000000000002" y="40" />
+            </Array>
+            <mxPoint x="200" y="40" as="sourcePoint" />
+            <mxPoint x="750" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-5" connectable="0" parent="rU7sWAlZ73zLmYH_MViF-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=light-dark(#000000, #ededed);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Event: OnMapLoadStart&amp;lt;MapId&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.8538" as="geometry">
+            <mxPoint x="-111" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-16" parent="vrYoquOs3x_3YFy68ECE-12" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#F0F0F0,#330066);size=80;" value="Event" vertex="1">
+          <mxGeometry height="840" width="160" x="680" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="rU7sWAlZ73zLmYH_MViF-17" parent="rU7sWAlZ73zLmYH_MViF-16" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeColor=light-dark(#1B1F24, #cfd3d7);strokeWidth=2;fontSize=14;fontColor=light-dark(#000000, #ededed);fillColor=light-dark(#D9EAF7, #1a2934);labelPosition=left;verticalLabelPosition=top;align=right;verticalAlign=bottom;" value="" vertex="1">
+          <mxGeometry height="140" width="20" x="70" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
